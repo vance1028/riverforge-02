@@ -142,7 +142,7 @@ func (r *Report) AddItem(item ReportItem) {
 	case StatusAlreadyArchived:
 		r.AlreadyArchived++
 	}
-	if Status(item.Status) == StatusPassed {
+	if Status(item.Status) == StatusPassed || Status(item.Status) == StatusArchived {
 		r.EstimatedIngest++
 	}
 }
